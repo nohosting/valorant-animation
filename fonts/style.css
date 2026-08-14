@@ -1,0 +1,21 @@
+@font-face {
+    font-family: 'Druk Wide';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Druk Wide'), url('DrukWideBold.woff') format('woff');
+}
+
+@font-face {
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/montserrat-v31-cyrillic_cyrillic-ext_latin-regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/montserrat-v31-cyrillic_cyrillic-ext_latin-700.woff2') format('woff2');
+}
